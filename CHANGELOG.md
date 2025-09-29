@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.7.0] - 2025-09-29
+
+### Added
+
+- [Collaborator] Add generic API tool to call any Collaborator endpoint with custom commands and arguments
+- [Collaborator] Add tool to find review by ID
+- [Collaborator] Add tool to create a new review
+- [Collaborator] Add tool to reject a review by ID and reason
+
 ## [0.6.0] - 2025-09-15
 
 ### Added
